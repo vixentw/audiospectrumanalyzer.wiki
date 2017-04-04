@@ -1,1 +1,1 @@
-Welcome to the audiospectrumanalyzer wiki!
+Hi.
