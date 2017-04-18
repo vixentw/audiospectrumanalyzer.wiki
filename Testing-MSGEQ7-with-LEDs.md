@@ -1,1 +1,0 @@
-For my first test using the MSGEQ7, I wanted to display the DC output visually using LEDs. The higher the value, the more LEDs will light up.
