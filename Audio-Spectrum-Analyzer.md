@@ -8,3 +8,9 @@ The MSGEQ7 is a seven band graphic equalizer. It divides an audio signal into se
 
 The peak DC value is scanned by using the reset and strobe pins. Reset resets the multiplexor and reset low enables the strobe pin. For each strobe, a band is scanned, 63Hz through 16kHz and reset.
 
+## Individually Addressable RGB LED Strips
+I will be using individually addressable RGB LED strips to show the DC value output of the MSGEQ7 visually. The more LEDs in the strip that light up, the higher the DC value. I have full control on how I want the LEDs to react. I am limited only to my knowledge and understanding. 
+
+## WS2812B
+In each of the individual LED on the strip is a small chip called the WS2812B. 
+
