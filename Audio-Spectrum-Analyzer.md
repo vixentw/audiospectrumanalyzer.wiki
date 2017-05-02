@@ -14,3 +14,6 @@ I will be using individually addressable RGB LED strips to show the DC value out
 ## WS2812B
 In each of the individual LED on the strip is a small chip called the WS2812B. It takes in a stream of data in a single input. It controls what the color of the pixel that you want. The first LED takes in the first 24 bits from the data stream, 8 bits for each color. After taking its needed data, it amplifies the rest of the stream of data and sends it to the next WS2812B chip in the next LED
 
+## Arduino
+By using an Arduino, I am able to take the DC values from the MSGEQ7 chip and create different ways or animations to display those values.
+
